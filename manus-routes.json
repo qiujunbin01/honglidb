@@ -1,0 +1,12 @@
+{
+  "routes": [
+    { "path": "/", "title": "概览" },
+    { "path": "/strategies", "title": "策略库" },
+    { "path": "/strategies/:id", "title": "策略详情" },
+    { "path": "/compare", "title": "策略对比" },
+    { "path": "/lab", "title": "参数实验室" },
+    { "path": "/signals", "title": "当前信号" },
+    { "path": "/calculator", "title": "下单计算器" },
+    { "path": "/notes", "title": "数据与规则" }
+  ]
+}
